@@ -1,5 +1,6 @@
 import cv2
 import sys
+import numpy as np
 
 def detect_face(img, face_cascade):
     gray = cv2.cvtColor(img, cv2.COLOR_BGR2GRAY)
@@ -57,7 +58,6 @@ def swap_face(src_path, dst_path, out_path):
     print(f"Face swapped image saved to {out_path}")
 
 if __name__ == "__main__":
-    import numpy as np
     if len(sys.argv) != 4:
         print("Usage: python fa ce_swap.py <source.jpg> <destination.jpg> <output.jpg>")
         sys.exit(1)
